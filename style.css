@@ -1,0 +1,196 @@
+/* font */
+
+@font-face {
+    font-family: 'parasto';
+    src: url(./font/Parastoo-Regular.ttf);
+    font-weight: 100;
+}
+
+
+/* code */
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* background: black; */
+    font-family: parasto;
+}
+
+.darkmode{
+    background: black;
+    color: white;
+}
+.header{
+    width: 100%;
+    height: 100px;
+    position: fixed;
+    font-size: 15px;
+    margin-left: 45px;
+    color: black;
+}
+
+
+/* navbar */
+
+.nav-Row{
+    width: 50%;
+    height: 100%;
+}
+
+.nav-Row ul {
+    display: flex;
+}
+.header ul li {
+    list-style-type: none;
+    padding: 10px 15px;
+    font-family: monospace;
+}
+.header li a{
+    text-decoration: none;
+    color: black;
+}
+
+
+.nav-open{
+    z-index: -5;
+    position: absolute;
+    font-size: 25px;
+    border: none;
+    margin: 15px;
+    border-radius: 7px;
+    display: none;
+}
+.nav-colummar{
+    width: 20%;
+    height: 150vh;
+    border-left: 1px solid gray;
+    background: white;
+    display: none;
+    /* z-index: 100; */
+}
+.cloesbtn{
+    width: 50px;
+    margin: 8px;
+}
+
+.nav-colummar h1{
+    font-size: x-large;
+    font-weight: 200;
+    text-align: center;
+    padding-bottom: 5px;
+    border-bottom: 1px solid black;
+}
+
+.nav-colummar ul{
+    margin: 0;
+    padding: 0;
+}
+
+.nav-colummar li{
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+}
+
+.dark-btn{
+    position: relative;
+    top: 100px;
+    right: 30%;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: aliceblue;
+}
+
+
+/* hero */
+.hero{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap:wrap;
+}
+
+.section-left{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section-left img{
+    width: 500px;
+}
+
+.section-right{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.section-right h1{
+    font-size: 50px;
+    margin: 15px;
+}
+.section-right h2{
+    font-size: 60px;
+    margin: 10px;
+}
+
+/* about */
+.about-me{
+    width: 100%;
+    padding-top: 100px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.about-me .firstphoto{
+    width: 100%;
+    height: 300px;
+    border-bottom-left-radius: 40%;
+     border-bottom-right-radius: 40% ;
+}
+
+.about-me .secendphoto{
+    width: 200px;
+    height: 200px;
+    box-shadow: 0 0 10px black;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 100;
+}
+
+.about-me p{
+    width: 60%;
+    text-align: justify;
+    margin-top: 20px;
+}
+
+
+.skills{
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.any-skills{
+    width: 50%;
+    height: 80px;
+}
+.tape{
+    width: 400px;
+    height: 20px;
+    background: gray;
+}
+
+.value-tape{
+    height: 100%;
+    background-color: aqua;
+}
+
