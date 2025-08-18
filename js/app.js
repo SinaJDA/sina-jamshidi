@@ -60,5 +60,6 @@ btndark.addEventListener('click',()=>{
     
    window.addEventListener('load',()=>{
     document.querySelector('.loding').style.display = 'none';
+    document.querySelector('.loding').body.style.overflow = 'hidden';
    })
     
