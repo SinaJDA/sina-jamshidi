@@ -24,7 +24,7 @@ body{
     padding: 0;
     box-sizing: border-box;
     font-family: parasto, ;
-    background: var(--dark-mode);
+    background: rgb(255, 141, 84);
     color: var(--light-mode);
 }
 .loding{
@@ -36,7 +36,7 @@ body{
     height: 100px;
     border: 10px solid gray;
     border-radius: 50%;
-    border-top-color: aqua;
+    border-top-color: rgb(117, 55, 29);
     animation: loding 1s linear infinite;
 }
 .navbar{
@@ -72,6 +72,10 @@ body{
 
 .aboutme{
     text-align: justify;
+    background-color: rgba(83, 55, 20,0.5);
+    padding: 20px;
+    border-radius: 10px;
+    border-right: 5px solid rgb(83, 55, 20);
 }
 
 .nav-link{
@@ -86,7 +90,8 @@ body{
 
 .div-ui{
     text-align: center;
-    border: 1px solid gray;
+    background-color: rgba(192, 192, 192, 0.5);
+    border: 1px solid rgb(210, 210, 210);
     border-radius: 10px;
     box-shadow: 0 0 5px gray;
     padding: 25px;
@@ -97,6 +102,8 @@ body{
 }
 .div-ui i{
     font-size: 70px;
+    position: relative;
+    bottom: 45px;
 }
 
 .div-ui:hover{
@@ -120,12 +127,12 @@ body{
     height: 20px;
     border-radius: 5px;
     overflow: hidden;
-    background: rgb(160, 160, 160);
+    background: rgba(160, 160, 160,0.5);
 }
 
 .value-tape{
     height: 100%;
-    background: aqua;
+    background: rgb(122, 36, 14);
     
 }
 
@@ -156,6 +163,40 @@ transition: 0.5s;
 
 }
 
+.ad{
+   height: 300px;
+}
+.nvar{
+    width: 99%;
+    height: 40px;
+    background-color: greenyellow;
+    transform: rotate(8deg);
+    margin:100px 0;
+    overflow: hidden;
+    position: absolute;
+}
+.nvar2{
+    width: 99%;
+    height: 40px;
+    background-color: rgb(255, 154, 47);
+    transform: rotate(-7deg);
+    margin:100px 0;
+    overflow: hidden;
+    position: absolute;
+}
+.text{
+    width: 100%;
+    display: flex;
+    padding: 10px 0;
+    animation: move 20s linear infinite;
+    transform: translateX(1400px);
+}
+
+.text p{
+    width: auto;
+    padding: 0 30px;
+    color: black;
+}
 
 
 @keyframes loding {
@@ -163,4 +204,10 @@ transition: 0.5s;
         transform: rotate(360deg);
     }
     
+}
+
+@keyframes move {
+    100%{
+        transform: translateX(-1500px);
+    }
 }
