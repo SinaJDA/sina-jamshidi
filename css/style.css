@@ -24,7 +24,7 @@ body{
     padding: 0;
     box-sizing: border-box;
     font-family: parasto, ;
-    background: #fffff;
+    background: #ffffff;
     color: var(--light-mode);
 }
 .loding{
