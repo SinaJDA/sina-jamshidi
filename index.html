@@ -8,240 +8,275 @@
     <link rel="stylesheet" href="./css/bootstrap.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
 </head>
 
 <body>
-    <div class="header">
-        <nav class="navbar navbar-expand-lg fixed-top" style="background:#1e3a8a;">
-            <div class="container-fluid">
-                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
-                    data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation" style="background:#1e3a8a;">
-                    <i class='bx  bx-menu navbar-icon' style="color: #000000;"></i>
-                </button>
-                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
-                    aria-labelledby="offcanvasNavbarLabel" style="background: #1e3a8a;">
-                    <div class="offcanvas-header">
-                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                    </div>
-                    <div class="offcanvas-body" style="background: #1e3a8a;">
-                        <ul class="navbar-nav justify-content-start flex-grow-1 pe-3" >
-                            <li class="nav-item">
-                                <a class="nav-link" aria-current="page" href="#">اصلی</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#">مهارت</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#">درباره من</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#">گیت هاب</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#">ارتباط</a>
-                            </li>
-                        </ul>
-                        <hr>
-                        <button class=" btn btn-dark d-md-none mt-5">دارک مود</button>
-                    </div>
+    <!-- navbar -->
+<nav>
+    <button class="btn" type="button" data-bs-toggle="offcanvas" style="position: fixed;" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions"><i class="bi bi-list"></i></button>
+    <h1>SinaJDA</h1>
+</nav>
+<div class="offcanvas offcanvas-end" dir data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+  <div class="offcanvas-header">
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <ul>
+        <li>خانه</li>
+        <li>درباره من</li>
+        <li>رزومه</li>
+        <li>نمومه کارها</li>
+        <li>خدمات</li>
+        <li>ارتباط</li>
+    </ul>
+  </div>
+</div>
+<!-- hero-section -->
+<div class="container">
+    <div class="row">
+        <div class="col-sm-12 col-lg-6 vh-75  d-grid  h-min mt-md-2">
+            <ul>
+                <li>توسعه دهنده وب</li>
+            </ul>
+            <h1>
+                خلق تجربیات دیجیتال آرام با جزئیات متفکرانه
+            </h1>
+            <p>Integer euismod nisl vitae sapien dictum, sed tempor urna posuere. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Vivamus vel hendrerit augue.</p>
+
+            <div class="btn-section ">
+                <button class="btn-view"><i class="bi bi-arrow-right-short" style="padding-left: 10px; font-size: 20px;"></i>مشاهده آثار برگزیده</button>
+                <button class="btn-call"><i class="bi bi-envelope" style="padding-left: 10px; font-size: 20px;"></i>تماس بگیرید</button>
+            </div>
+            <div class="meta d-flex">
+                <h4><i class="bi bi-geo-alt"></i>ایران,البرز</h4>
+                <h4><i class="bi bi-broadcast"></i>اماده انجام پروژه فریلنسری</h4>
+            </div>
+        </div>
+
+        <div class="col-sm-12 col-lg-6  d-flex justify-content-center align-items-center htwo-min">
+            <div class="image-box">
+                <div class="box-item">
+                <h4 class="first-item">Back-end<i class="bi bi-laptop"></i></h4>
+                <h4 class="second-item">Front-end<i class="bi bi-braces"></i></h4>
+                <h4 class="third-item">بیش از 1 سال سابقه در ساخت رابط‌های کاربری زیبا<i class="bi bi-star"></i></h4>
                 </div>
             </div>
-        </nav>
+        </div>
     </div>
 
-    <div class="loding">
-    </div>
-
+</div>
     
-    <div class="container-fluid h-100">
-        <!-- hero section -->
-        <div class="row  mt-5">
-            <div class="section-first text-center d-flex justify-content-center flex-column align-items-center">
-                <h1 data-aos="fade-up" data-aos-delay="400" data-aos-duration="500">سینا هستم </h1>
-                <h2 data-aos="fade-up" data-aos-delay="900" data-aos-duration="700">برنامه نویس وب <i class='bx  bx-code-alt' style='color:#000000'></i> </h2>
-                <small style="font-size: 20px;" data-aos="fade-up" data-aos-delay="1800" data-aos-duration="1500">توسعه دهنده وب , طراح وب ,برنامه نویس بک اند</small>
-                <button class="btn mt-3" style="background-color: rgba(0, 0, 0,0.5);"><a href="" style="text-decoration: none; color:black;" id="showAlert"> بزن بریم</a></button>
+<!-- about section -->
+<div class="container">
+    <div class="about d-flex justify-content-center align-items-center flex-column">
+        <h2>درباره من</h2>
+        <p>تنها وقتی موفق میشی که موفقیت به اندازه‌ی نفس کشیدن برات مهم باشه.</p>
+    </div>
+    <div class="about-me">
+        <p>سلام، من سینا هستم — یک توسعه‌دهنده خلاق با ذهنی آرام که صفحه های دیجیتالی را خلق می‌کند</p>
+        <h2>من با توسعه‌ وب و علاقه به طراحی مدرن و کارآمد. تمرکز من روی خلق تجربه‌های دیجیتال جذاب و کاربردی است و همیشه دنبال راه‌حل‌های خلاقانه برای مسائل پیچیده می‌گردم.
+با تجربه در HTML، CSS، JavaScript، React و ابزارهای مدرن مثل Tailwind و Bootstrap، هدفم ارائه پروژه‌های با کیفیت و قابل اعتماد است. این سایت رزومه من است و نمایانگر مهارت‌ها، تجربیات و پروژه‌هایی است که با شور و دقت انجام داده‌ام.</h2>
+    </div>
+    <div class="btn-section mt-5">
+                <button class="btn-view"><i class="bi bi-arrow-right-short" style="padding-left: 10px; font-size: 20px;"></i>مشاهده آثار برگزیده</button>
+                <button class="btn-call"><i class="bi bi-download" style="padding-left: 10px; font-size: 20px;"></i>دانلود رزومه</button>
             </div>
+</div>
+
+   <div class="container">
+        <div class="row d-flex justify-content-center mt-5" style="direction: ltr;">
+        <div class="col-sm-6 col-lg-3 border">
+            <i class="bi bi-layout-text-window"></i>
+            <h6>رابط کاربری/تجربه کاربری</h6>
         </div>
-
-         <div class="ad">
-          <div class="nvar">
-            <div class="text">
-                <p>React</p>
-                <p>Html</p>
-                <p>BootStrap</p>
-                <p>Tailwind</p>
-                <p>Css</p>
-                <p>JavaScript</p>
-                <P>Next</P>
-                <p>Npm</p>
-                <p>Git</p>
-            </div>
+        <div class="col-sm-6 col-lg-3 border">
+            <i class="bi bi-code-slash"></i>
+            <h6>React.js & JavaScript</h6>
         </div>
-          <div class="nvar2">
-            <div class="text" style="animation-delay: 5s;">
-                <p>Web programmer</p>
-                <p>Back end</p>
-                <p>Front end</p>
-                <p>Phyton</p>
-                <p>Web design</p>
-            </div>
+        <div class="col-sm-6 col-lg-3 border">
+            <i class="bi bi-phone"></i>
+            <h6>رسپانسیو</h6>
+        </div>    
         </div>
-      </div>
+    </div>
+    <div class="bio">
+        <p>«ساختن تجربیات تمیز و معنادار از طریق کدنویسی متفکرانه و طراحی بی‌صدا.»</p>
+    </div>
+<!-- about section -->
 
-        <!-- about me -->
-        <div class="container">
-            <h1 class="pb-5 text-center">درباره من</h1>
-            <p class="mb-5 aboutme" id="about">سلام، من سینا هستم، توسعه‌دهنده وب با علاقه به طراحی مدرن و کارآمد. تمرکز من روی خلق تجربه‌های دیجیتال جذاب و کاربردی است و همیشه دنبال راه‌حل‌های خلاقانه برای مسائل پیچیده می‌گردم.
-<br>با تجربه در HTML، CSS، JavaScript، React و ابزارهای مدرن مثل Tailwind و Bootstrap، هدفم ارائه پروژه‌های با کیفیت و قابل اعتماد است. این سایت رزومه من است و نمایانگر مهارت‌ها، تجربیات و پروژه‌هایی است که با شور و دقت انجام داده‌ام.</p>
+
+ <!-- fun factor -->
+<div class="container">
+          <div class="row g-3 justify-content-center">
+            <div class="col-6 col-md-3 col-lg-2 aos-init aos-animate" data-aos="zoom-in" data-aos-delay="120">
+              <div class="fact-pill">
+                <i class="bi bi-magic"></i>
+                <span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">مینیمالیسم</font></font></span>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2 aos-init aos-animate" data-aos="zoom-in" data-aos-delay="160">
+              <div class="fact-pill">
+                <i class="bi bi-headphones"></i>
+                <span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">بیت های ترپ</font></font></span>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2 aos-init aos-animate" data-aos="zoom-in" data-aos-delay="200">
+              <div class="fact-pill">
+                <i class="bi bi-geo-alt"></i>
+                <span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">پیاده روی</font></font></span>
+              </div>
+            </div>
+            <div class="col-6 col-md-3 col-lg-2 aos-init aos-animate" data-aos="zoom-in" data-aos-delay="240">
+              <div class="fact-pill">
+                <i class="bi bi-laptop"></i>
+                <span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">کدنویسی</font></font></span>
+              </div>
+            </div>
+          </div>
         </div>
+ <!-- fun factor -->
 
-     
-        <!-- servise -->
-
-        <div class="container-fluid">
-            <div class="row services">
-
-
-                <div class="div-ui col-sm-12 col-md-6 col-lg-3 p-2 m-3" data-aos="zoom-in">
-                    <i class='bx  bx-grid'></i>
-                    <h1 class="text-black">طراحی</h1>
-                </div>
-                <div class="div-ui col-sm-12 col-md-6 col-lg-3 p-2 m-3"  data-aos="zoom-in"v>
-                    <i class='bx  bx-globe-alt'></i>
-                    <h1 class="text-black">توسعه وب</h1>
-                </div>
-                <div class="div-ui col-sm-12 col-md-6 col-lg-3 p-2 m-3"  data-aos="zoom-in">
-                    <i class='bx  bx-mobile-alt'></i>
-                    <h1 class="text-black">وب ریسپانسیو</h1>
-                </div>
-                <div class="div-ui col-sm-12 col-md-6 col-lg-3 p-2 m-3"  data-aos="zoom-in">
-                    <i class='bx  bx-group'></i>
-                    <h1 class="text-black">کار تیمی</h1>
-                </div>
-                <div class="div-ui col-sm-12 col-md-6 col-lg-3 p-2 m-3"  data-aos="zoom-in">
-                    <i class='bx  bx-font-family'></i>
-                    <h1 class="text-black">تایپ سریع</h1>
-                </div>
+ <!-- Skills section -->
+<div class="container">
+    <div class="h-50 text-center mt-5 mb-5">
+        <h1>مهارت‌ها</h1>
+    </div>
+    <div class="row gy-4">
+          <div class="col-lg-4 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+            <article class="skill-block skills-animation">
+              <header class="d-flex align-items-center justify-content-between mb-2">
+                <h3 class="skill-title">HTML</h3>
+              </header>
+              <div class="progress slim">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" style="width: 87%; background-color: black;"></div>
+              </div>
+            </article>
             </div>
+
+    <div class="col-lg-4 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+            <article class="skill-block skills-animation">
+              <header class="d-flex align-items-center justify-content-between mb-2">
+                <h3 class="skill-title">CSS</h3>
+              </header>
+              <div class="progress slim">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" style="width: 90%; background-color: black;"></div>
+              </div>
+            </article>
+            </div>
+    <div class="col-lg-4 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+            <article class="skill-block skills-animation">
+              <header class="d-flex align-items-center justify-content-between mb-2">
+                <h3 class="skill-title">JAVASCRIPT</h3>
+              </header>
+              <div class="progress slim">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" style="width: 50%; background-color: black;"></div>
+              </div>
+            </article>
+            </div>
+    <div class="col-lg-4 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+            <article class="skill-block skills-animation">
+              <header class="d-flex align-items-center justify-content-between mb-2">
+                <h3 class="skill-title">BOOTSTRAP</h3>
+              </header>
+              <div class="progress slim">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" style="width: 70%; background-color: black;"></div>
+              </div>
+            </article>
+            </div>
+    <div class="col-lg-4 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+            <article class="skill-block skills-animation">
+              <header class="d-flex align-items-center justify-content-between mb-2">
+                <h3 class="skill-title">TAILWIND</h3>
+              </header>
+              <div class="progress slim">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" style="width: 60%; background-color: black;"></div>
+              </div>
+            </article>
+            </div>
+    <div class="col-lg-4 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+            <article class="skill-block skills-animation">
+              <header class="d-flex align-items-center justify-content-between mb-2">
+                <h3 class="skill-title">GIT</h3>
+              </header>
+              <div class="progress slim">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" style="width: 50%; background-color: black;"></div>
+              </div>
+            </article>
+            </div>
+    <div class="col-lg-4 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+            <article class="skill-block skills-animation">
+              <header class="d-flex align-items-center justify-content-between mb-2">
+                <h3 class="skill-title">NPM</h3>
+              </header>
+              <div class="progress slim">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" style="width: 40%; background-color: black;"></div>
+              </div>
+            </article>
+            </div>
+    <div class="col-lg-4 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+            <article class="skill-block skills-animation">
+              <header class="d-flex align-items-center justify-content-between mb-2">
+                <h3 class="skill-title">REACT</h3>
+              </header>
+              <div class="progress slim">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" style="width: 40%; background-color: black;"></div>
+              </div>
+            </article>
+            </div>
+    <div class="col-lg-4 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+            <article class="skill-block skills-animation">
+              <header class="d-flex align-items-center justify-content-between mb-2">
+                <h3 class="skill-title">PYTHON</h3>
+              </header>
+              <div class="progress slim">
+                <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100" style="width: 10%; background-color: black;"></div>
+              </div>
+            </article>
+            </div>
+</div>           
+</div>               
+ <!-- Skills section -->
+
+
+
+
+ <div class="container">
+<div class="row gx-5 gy-4 mt-5 align-items-center alt-grid">
+          <div class="col-lg-5 order-lg-2 aos-init aos-animate" data-aos="fade-left" data-aos-delay="150">
+            <div class="soft-card p-4 rounded-2">
+              <h4 class="mini-head mb-3"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">جعبه ابزار</font></font></h4>
+              <ul class="list-unstyled tool-list mb-0">
+                <li class="d-flex align-items-center gap-2"><i class="bi bi-check2"></i><span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">فیگما، اسکچ، ادوبی ایکس&zwnj;دی</font></font></span></li>
+                <li class="d-flex align-items-center gap-2"><i class="bi bi-check2"></i><span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">فریمر، پروتوپای</font></font></span></li>
+                <li class="d-flex align-items-center gap-2"><i class="bi bi-check2"></i><span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">ساس، بوت&zwnj;استرپ، تیل&zwnj;ویند</font></font></span></li>
+                <li class="d-flex align-items-center gap-2"><i class="bi bi-check2"></i><span><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">گیت، گیت&zwnj;هاب، وایت</font></font></span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7 order-lg-1 aos-init aos-animate" data-aos="fade-up" data-aos-delay="200">
+            <div class="note">
+              <p class="mb-0"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">عشق مانند نواختن پیانو است،
+ابتدا باید نواختن را بر اساس قواعد یاد بگیری.
+سپس قواعد را فراموش کنی و با قلبت بنوازی.</font></font></p>
+            </div>
+          </div>
         </div>
-
-
-
-       <div class="container-fluid mt-5">
-        <div class="row">
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>HTML</small>
-                <div class="tape">
-                    <div class="value-tape" value="90" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>CSS</small>
-                <div class="tape">
-                    <div class="value-tape" value="80" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>JAVA SCRIPT</small>
-                <div class="tape">
-                    <div class="value-tape" value="50" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>BooTSTRAP</small>
-                <div class="tape">
-                    <div class="value-tape" value="70" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>TAILWIND</small>
-                <div class="tape">
-                    <div class="value-tape" value="60" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>GIT</small>
-                <div class="tape">
-                    <div class="value-tape" value="40" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>NPM</small>
-                <div class="tape">
-                    <div class="value-tape" value="30" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>REACT</small>
-                <div class="tape">
-                    <div class="value-tape" value="40" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            </div>
-
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>PYTHON</small>
-                <div class="tape">
-                    <div class="value-tape" value="20" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            <div class="any-skills col-sm-12 col-md-6">
-                <small>RESPONSIVE</small>
-                <div class="tape">
-                    <div class="value-tape" value="70" data-aos="fade-left"></div>
-                </div>
-            </div>
-
-            </div>
-
-            
-        </div>
-       </div>
-
-       <div class="container-fluid mt-3">
-        <div class="row">
-            <div class="col-sm-12 col-md-6 mt-3">
-                <a href="https://musicplayer-kappa-six.vercel.app/"><img src="./photo/musicplayer-kappa-six.vercel.app_.png" class="img-thumbnail" alt=""></a>
-            </div>
-            <div class="col-sm-12 col-md-6 mt-3">
-                <a href="https://myweb-cyan-nine.vercel.app/"><img src="./photo/myweb-cyan-nine.vercel.app_ (4).png" class="img-thumbnail h-100" alt=""></a>
-            </div>
-            <div class="col-sm-12 col-md-6 mt-3">
-                <a href="https://sinajda.github.io/Clock/"><img src="./photo/sinajda.github.io_Clock_.png" class="img-thumbnail" alt=""></a>
-            </div>
-            <div class="col-sm-12 col-md-6 mt-3">
-                <a href="https://sinajda.github.io/login-panel/"><img src="./photo/sinajda.github.io_login-panel_ (1).png" class="img-thumbnail" style="height: 100%;" alt=""></a>
-            </div>
-            <div class="col-sm-12 col-md-6 mt-3">
-                <a href="https://calculator-brown-sigma.vercel.app/"><img src="./photo/calculator-brown-sigma.vercel.app_.png" class="img-thumbnail" style="height: 100%;" alt=""></a>
-            </div>
-        </div>
-       </div>
-
-       
+ </div>
   
 
 
-    <!-- link javascript -->
-    <script src="./js/bootstrap.min.js"></script>
-    <script src="./js/app.js"></script>
+   <!-- link javascript -->
+   <script src="./js/bootstrap.min.js"></script>
+   <script src="./js/app.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     
 
-    <script>
+    <!-- <script>
   AOS.init();
-</script>
+</script> -->
 
 </body>
 
