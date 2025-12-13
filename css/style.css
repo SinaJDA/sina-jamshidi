@@ -113,12 +113,13 @@ nav h1{
 }
 
 .about-me p{
-text-align: center;
+text-align: justify;
 font-size: 50px;
 }
 .about-me h2{
     margin-top: 40px;
     font-weight: 200;
+    text-align: justify;
 }
 
 .border{
@@ -145,13 +146,68 @@ font-size: 50px;
     border: 1px dashed gray;
 }
 
+/* .show-Portfolio{
+    position: relative;
+} */
 
+.show-Portfolio ul{
+    display:flex;
+    justify-content: center;
+    align-items: center; 
+    margin:50px 0;
+}
+.show-Portfolio ul li{
+    margin: 0 15px;
+    list-style-type: none;
+}
 
+.show-Portfolio button{
+    all: unset;
+    cursor: pointer;
+    position: relative;
+}
 
+.show-Portfolio button::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    height: 3px;
+    width: 0;
+    display: block;
+    background-color: black;
+    transition: 0.3s ease-in-out;
+}
 
+.show-Portfolio button.active::before{
+    width: 100%;
+}
 
+.show-work img{
+    width: 100%;
+    padding-bottom: 25px;
+    border-radius: 20px;
+}
 
+.show-work h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 60%;
+    border-radius: 10px;
+    background-color: rgb(141, 141, 141);
+}
 
+.social-links a{
+ color: black;
+ padding: 15px 10px;
+}
+
+.contact-sidebar{
+    background-color: rgba(141, 141, 141, 0.2);
+    padding: 60px;
+}
 
 @media screen and (max-width: 576px) {
     .h-min{
