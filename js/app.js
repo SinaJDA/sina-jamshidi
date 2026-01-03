@@ -1,4 +1,12 @@
 const design = [
+  {
+        id:1,
+        url:"https://chef-fast-food.vercel.app/",
+        png:"./photo/chef-fast-food.vercel.app_.png",
+        name:"shop",
+        all:"all",
+        about:"REACT,BOOTSTRAP"
+    },
     {
         id:1,
         url:"https://myweb-cyan-nine.vercel.app/",
@@ -12,7 +20,6 @@ const design = [
         url:"https://sinajda.github.io/Clock/",
         png:"./photo/sinajda.github.io_Clock_.png",
         name:"mini-project",
-        all:"all",
         about:"HTML,CSS,JS"
     },
     {
@@ -20,7 +27,6 @@ const design = [
         url:"https://calculator-brown-sigma.vercel.app/",
         png:"./photo/calculator-brown-sigma.vercel.app_.png",
         name:"mini-project",
-        all:"all",
         about:"HTML,CSS,REACT"
     },
      {
@@ -28,16 +34,16 @@ const design = [
         url:"https://sinajda.github.io/Word-Analytics/",
         png:"./photo/sinajda.github.io_Word-Analytics_.png",
         name:"mini-project",
-        all:"all",
         about:"HTML,CSS,JS"
 
     },
     {
         id:1,
-        url:"",
-        png:"",
-        name:"",
-        all:""
+        url:"https://musicplayer-kappa-six.vercel.app/",
+        png:"./photo/musicplayer-kappa-six.vercel.app_.png",
+        name:"mini-project",
+        all:"all",
+        about:"HTML,CSS,JS"
     },
     
 ]
